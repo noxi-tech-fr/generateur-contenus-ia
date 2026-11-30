@@ -1,4 +1,5 @@
 import profil from '../config/profil.js';
+import tonParDefaut from '../config/ton.js';
 import { generate, parseJson } from './_lib/gemini.js';
 import { fetchRepo } from './_lib/github.js';
 import { FORMATS, buildContentPrompt, parseContent } from './_lib/prompts.js';
@@ -29,7 +30,7 @@ export async function POST(request) {
       return json({ error: 'Donne un sujet (10 caractères minimum) ou un lien de repo GitHub.' }, 400);
     }
 
-    const prompt = buildContentPrompt({ source, sourceLabel, guide: body.guide, formats, precisions: body.precisions, profil });
+    const prompt = buildContentPrompt({ source, sourceLabel, guide: String(body.guide || '').trim() || tonParDefaut, formats, precisions: body.precisions, profil });
     const text = await generate(prompt, { apiKey: process.env.GEMINI_API_KEY, model: process.env.GEMINI_MODEL });
     const contenus = parseContent(parseJson(text), formats);
     if (contenus.portfolio && repoUrl) contenus.portfolio.lienRepo = repoUrl;

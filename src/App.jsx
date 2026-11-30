@@ -28,7 +28,16 @@ export default function App() {
   const [historique, setHistorique] = useState(() => lire('historique', []));
 
   useEffect(() => {
-    appeler('config').then(setConfig).catch(() => setConfig({ protege: false, cle: true }));
+    appeler('config')
+      .then((c) => {
+        setConfig(c);
+        // Premier passage : on part du guide de ton fourni avec le projet
+        if (!lire('guide', '') && c.guide) {
+          setGuide(c.guide);
+          ecrire('guide', c.guide);
+        }
+      })
+      .catch(() => setConfig({ protege: false, cle: true }));
   }, []);
 
   const changerGuide = (g) => {

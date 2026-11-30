@@ -54,7 +54,9 @@ La clé Gemini reste **côté serveur** : elle n'est jamais envoyée au navigate
 4. **Onglet « Mon ton »** : colle 3 à 5 de tes textes, clique sur **Analyser mon ton**, relis le guide.
 5. **Onglet « Créer »** : colle un lien de repo (par exemple `https://github.com/noxi-tech-fr/veille-ia-digest`), choisis tes formats, puis **Générer**.
 
-Pour changer ce que l'IA sait de toi (compétences, liens, recherche d'alternance), modifie [`config/profil.js`](config/profil.js).
+Pour changer ce que l'IA sait de toi (compétences, liens, chiffres, recherche d'alternance), modifie [`config/profil.js`](config/profil.js).
+
+Un premier guide de ton est déjà fourni dans [`config/ton.js`](config/ton.js), tiré de 3 de mes textes. Il est chargé au premier lancement, et tu peux le remplacer depuis l'onglet « Mon ton ».
 
 ## Mise en ligne sur Vercel
 
@@ -84,6 +86,7 @@ api/
   config.js        GET  : clé configurée ? code d'accès demandé ?
   _lib/            Gemini, GitHub, consignes (prompts), HTTP
 config/profil.js   Qui je suis (injecté dans chaque consigne)
+config/ton.js      Guide de ton par défaut
 src/               Interface React
 test/              Tests node:test
 ```

@@ -75,7 +75,8 @@ export function buildContentPrompt({ source, sourceLabel, guide, formats, precis
 
 Qui elle est : ${profil.accroche}. ${profil.recherche}. ${profil.defi}.
 Compétences : ${profil.competences.join(', ')}.
-Liens : portfolio ${profil.liens.portfolio}, GitHub ${profil.liens.github}.
+Chiffres vérifiés (les seuls à utiliser) : ${profil.chiffres}. Sa méthode : « ${profil.methode} ».
+Liens : portfolio ${profil.liens.portfolio}, GitHub ${profil.liens.github}${profil.liens.linkedin ? `, LinkedIn ${profil.liens.linkedin}` : ''}.
 
 # Son ton (à respecter à la lettre)
 ${str(guide) || "Pas encore de guide : ton professionnel et chaleureux, phrases simples, tutoiement sur Instagram, vouvoiement léger sur LinkedIn, quelques emojis bien placés."}

@@ -43,3 +43,10 @@ test('le code d’accès est vérifié quand il est défini', async () => {
     delete process.env.ACCESS_CODE;
   }
 });
+
+test('sans guide envoyé, le guide de ton par défaut est utilisé', async () => {
+  const appels = simulerGemini({ linkedin: { texte: 'Post' } });
+  await generer(requete({ sujet: 'Mon studio de contenus', formats: ['linkedin'] }));
+  assert.match(appels[0].body.contents[0].parts[0].text, /le code calcule, l'IA restitue, l'humain valide/);
+  assert.match(appels[0].body.contents[0].parts[0].text, /J'ai transformé mon CV en workflow/);
+});

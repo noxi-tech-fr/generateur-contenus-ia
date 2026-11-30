@@ -75,7 +75,7 @@ export default function App() {
     <div className="page">
       <header className="entete">
         <div>
-          <p className="surtitre">Défi 10 projets IA · Semaine 2</p>
+          <p className="surtitre">Défi 10 projets IA · Jour 2/10</p>
           <h1>Studio de contenus</h1>
           <p className="intro">Un sujet ou un repo GitHub en entrée, un reel, un post LinkedIn, une newsletter et une fiche portfolio en sortie, avec mon ton.</p>
         </div>

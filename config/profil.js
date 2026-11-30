@@ -22,5 +22,5 @@ export default {
   },
   "chiffres": "20 projets réalisés, 7 sites en ligne, 7 automatisations en production",
   "methode": "le code calcule, l'IA restitue, l'humain valide",
-  "defi": "Défi « 10 projets IA en 10 semaines » : un projet concret par semaine, partagé en public"
+  "defi": "Défi « 10 projets IA en 10 jours » : un projet concret par jour, partagé en public"
 };

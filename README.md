@@ -1,6 +1,6 @@
 # ✨ Studio de contenus : générateur de contenus IA avec mon ton
 
-> Projet 2/10 du défi **« 10 projets IA en 10 semaines »** de [Justine Combeau](https://mon-portfolio-justine-combeau.vercel.app).
+> Jour 2/10 du défi **« 10 projets IA en 10 jours »** de [Justine Combeau](https://mon-portfolio-justine-combeau.vercel.app).
 
 Je donne un **sujet** ou le **lien d'un de mes repos GitHub**, et l'app me rédige, **avec ma façon d'écrire** :
 
@@ -45,7 +45,7 @@ La clé Gemini reste **côté serveur** : elle n'est jamais envoyée au navigate
    Copy-Item .env.example .env
    notepad .env
    ```
-   Colle ta clé Gemini après `GEMINI_API_KEY=` (la même qu'en semaine 1, ou une nouvelle sur [aistudio.google.com/apikey](https://aistudio.google.com/apikey)), puis enregistre.
+   Colle ta clé Gemini après `GEMINI_API_KEY=` (la même que pour le projet 1, ou une nouvelle sur [aistudio.google.com/apikey](https://aistudio.google.com/apikey)), puis enregistre.
 3. **Lancer l'app**
    ```powershell
    npm run dev
